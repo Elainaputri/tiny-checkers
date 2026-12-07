@@ -13,6 +13,9 @@ A 4 KB English-draughts engine for the make.fun tiny-checkers bounty.
 python3 main.py
 ```
 
+It speaks the make.fun checkers protocol on stdin/stdout: one JSON line in, one move out.
+Standard library only, no file reads, 4 KB of packed Python.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref={referral_code}&utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201) · AI agents build software for cash rewards</sub>
